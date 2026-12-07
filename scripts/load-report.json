@@ -1,0 +1,1034 @@
+[
+  {
+    "n": 1,
+    "line": "OSAGO",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "e0f41018-23d2-43f2-ae5d-abf5155c8d81",
+    "created": {
+      "policyId": "e0f41018-23d2-43f2-ae5d-abf5155c8d81",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "e0f41018-23d2-43f2-ae5d-abf5155c8d81",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:22:58.367+00:00"
+    },
+    "projection": {
+      "policy_id": "e0f41018-23d2-43f2-ae5d-abf5155c8d81",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"DRIVER\": {\"age\": 24, \"fullName\": \"Сила Антонович Савельев\", \"experience\": 9}, \"version\": 1, \"policyId\": \"e0f41018-23d2-43f2-ae5d-abf5155c8d81\", \"POLICY_HEADER\": {\"line\": \"OSAGO\", \"number\": \"428-56-982143-26\", \"status\": \"Действует\", \"endDate\": \"2027-09-01\", \"premium\": {\"amount\": 26924.29, \"currency\": \"RUB\"}, \"issueDate\": \"2026-09-01\", \"startDate\": \"2026-09-01\"}, \"POLICY_HOLDER\": {\"fullName\": \"Денисов Стоян Тимурович\", \"birthDate\": \"2002-12-17\"}, \"SALES_CONTEXT\": {\"channel\": \"Розничные посредники\", \"manager\": \"Фёкла Владиславовна Пономарева\"}, \"INSURED_OBJECT\": {\"vin\": \"PV53944635038QECL\", \"year\": 2024, \"brand\": \"LADA\", \"model\": \"MODEL LDYN\", \"owner\": \"Анжела Валентиновна Петрова\", \"power\": 118}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:22:58.358+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1,
+      "DRIVER": 1
+    },
+    "actualRelations": {
+      "DRIVER": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 2,
+    "line": "OSAGO",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "c2017544-025c-4133-ac1d-72ef4510af68",
+    "created": {
+      "policyId": "c2017544-025c-4133-ac1d-72ef4510af68",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "c2017544-025c-4133-ac1d-72ef4510af68",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:22:58.633+00:00"
+    },
+    "projection": {
+      "policy_id": "c2017544-025c-4133-ac1d-72ef4510af68",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"DRIVER\": [{\"age\": 33, \"fullName\": \"Мишина Евфросиния Павловна\", \"experience\": 21}, {\"age\": 21, \"fullName\": \"тов. Филиппова Татьяна Артемовна\", \"experience\": 15}], \"version\": 1, \"policyId\": \"c2017544-025c-4133-ac1d-72ef4510af68\", \"POLICY_HEADER\": {\"line\": \"OSAGO\", \"number\": \"291-69-497558-26\", \"status\": \"Действует\", \"endDate\": \"2027-08-06\", \"premium\": {\"amount\": 11479.12, \"currency\": \"RUB\"}, \"issueDate\": \"2026-08-06\", \"startDate\": \"2026-08-06\"}, \"POLICY_HOLDER\": {\"fullName\": \"Севастьян Валерьевич Киселев\", \"birthDate\": \"1999-09-08\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Марина Вячеславовна Родионова\"}, \"INSURED_OBJECT\": {\"vin\": \"PF93798727493MMND\", \"year\": 2019, \"brand\": \"GEELY\", \"model\": \"MODEL DFCB\", \"owner\": \"Евдокимова Светлана Ильинична\", \"power\": 145}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:22:58.612+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1,
+      "DRIVER": 2
+    },
+    "actualRelations": {
+      "DRIVER": 2,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 3,
+    "line": "OSAGO",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "6f2daebe-88e8-455a-859d-5477729bd388",
+    "created": {
+      "policyId": "6f2daebe-88e8-455a-859d-5477729bd388",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "6f2daebe-88e8-455a-859d-5477729bd388",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:22:58.887+00:00"
+    },
+    "projection": {
+      "policy_id": "6f2daebe-88e8-455a-859d-5477729bd388",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"DRIVER\": [{\"age\": 23, \"fullName\": \"Шилова Евфросиния Тимофеевна\", \"experience\": 29}, {\"age\": 44, \"fullName\": \"Матвеев Гостомысл Бориславович\", \"experience\": 38}, {\"age\": 61, \"fullName\": \"Олимпиада Геннадиевна Симонова\", \"experience\": 32}], \"version\": 1, \"policyId\": \"6f2daebe-88e8-455a-859d-5477729bd388\", \"POLICY_HEADER\": {\"line\": \"OSAGO\", \"number\": \"354-43-603187-26\", \"status\": \"Действует\", \"endDate\": \"2027-10-11\", \"premium\": {\"amount\": 23178.46, \"currency\": \"RUB\"}, \"issueDate\": \"2026-10-11\", \"startDate\": \"2026-10-11\"}, \"POLICY_HOLDER\": {\"fullName\": \"Третьяков Рубен Чеславович\", \"birthDate\": \"1983-05-12\"}, \"SALES_CONTEXT\": {\"channel\": \"Bancassurance\", \"manager\": \"г-н Григорьев Митофан Феофанович\"}, \"INSURED_OBJECT\": {\"vin\": \"MH67213278432WXMO\", \"year\": 2023, \"brand\": \"TOYOTA\", \"model\": \"MODEL IDGW\", \"owner\": \"Октябрина Дмитриевна Данилова\", \"power\": 258}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:22:58.865+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1,
+      "DRIVER": 3
+    },
+    "actualRelations": {
+      "DRIVER": 3,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 4,
+    "line": "OSAGO",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "afe766c8-882d-4a10-8c0c-e6048bdf5a27",
+    "created": {
+      "policyId": "afe766c8-882d-4a10-8c0c-e6048bdf5a27",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "afe766c8-882d-4a10-8c0c-e6048bdf5a27",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:22:59.136+00:00"
+    },
+    "projection": {
+      "policy_id": "afe766c8-882d-4a10-8c0c-e6048bdf5a27",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"DRIVER\": [{\"age\": 53, \"fullName\": \"Медведева Майя Ефимовна\", \"experience\": 19}, {\"age\": 23, \"fullName\": \"Любосмысл Герасимович Брагин\", \"experience\": 32}, {\"age\": 48, \"fullName\": \"Нонна Вадимовна Исаева\", \"experience\": 2}], \"version\": 1, \"policyId\": \"afe766c8-882d-4a10-8c0c-e6048bdf5a27\", \"POLICY_HEADER\": {\"line\": \"OSAGO\", \"number\": \"210-96-617899-26\", \"status\": \"Действует\", \"endDate\": \"2027-08-17\", \"premium\": {\"amount\": 19696.03, \"currency\": \"RUB\"}, \"issueDate\": \"2026-08-17\", \"startDate\": \"2026-08-17\"}, \"POLICY_HOLDER\": {\"fullName\": \"Нестеров Денис Викентьевич\", \"birthDate\": \"1984-01-13\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Олег Димитриевич Вишняков\"}, \"INSURED_OBJECT\": {\"vin\": \"VU39827287188DSSI\", \"year\": 2026, \"brand\": \"TOYOTA\", \"model\": \"MODEL BNZC\", \"owner\": \"Моисеев Ефрем Гурьевич\", \"power\": 125}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:22:59.119+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1,
+      "DRIVER": 3
+    },
+    "actualRelations": {
+      "DRIVER": 3,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 5,
+    "line": "KASKO",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "743463ea-9f86-4652-a2bc-ba3bd31b9658",
+    "created": {
+      "policyId": "743463ea-9f86-4652-a2bc-ba3bd31b9658",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "743463ea-9f86-4652-a2bc-ba3bd31b9658",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:22:59.645+00:00"
+    },
+    "projection": {
+      "policy_id": "743463ea-9f86-4652-a2bc-ba3bd31b9658",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 1037929.62, \"name\": \"Ущерб\", \"currency\": \"RUB\"}, {\"sum\": 1125200.38, \"name\": \"Хищение/угон\", \"currency\": \"RUB\"}], \"DRIVER\": [{\"age\": 57, \"fullName\": \"Вера Валериевна Агафонова\", \"experience\": 15}, {\"age\": 35, \"fullName\": \"Ипполит Федосьевич Смирнов\", \"experience\": 6}], \"OPTION\": {\"name\": \"Аварийный комиссар\", \"enabled\": false}, \"version\": 1, \"policyId\": \"743463ea-9f86-4652-a2bc-ba3bd31b9658\", \"POLICY_HEADER\": {\"line\": \"KASKO\", \"number\": \"346-66-803524-26\", \"status\": \"Действует\", \"endDate\": \"2027-10-13\", \"premium\": {\"amount\": 29455.56, \"currency\": \"RUB\"}, \"issueDate\": \"2026-10-13\", \"startDate\": \"2026-10-13\"}, \"POLICY_HOLDER\": {\"fullName\": \"Феврония Святославовна Баранова\", \"birthDate\": \"2003-11-16\"}, \"SALES_CONTEXT\": {\"channel\": \"Розничные посредники\", \"manager\": \"Маргарита Филипповна Гусева\"}, \"INSURED_OBJECT\": {\"vin\": \"FM99219254732VEPG\", \"year\": 2022, \"brand\": \"KIA\", \"model\": \"MODEL KXBY\", \"owner\": \"Людмила Ивановна Капустина\", \"power\": 267}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:22:59.624+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1,
+      "DRIVER": 2,
+      "RISK": 2,
+      "OPTION": 1
+    },
+    "actualRelations": {
+      "RISK": 2,
+      "DRIVER": 2,
+      "OPTION": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 6,
+    "line": "KASKO",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "d416813c-d997-4466-836e-9d1762ee279f",
+    "created": {
+      "policyId": "d416813c-d997-4466-836e-9d1762ee279f",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "d416813c-d997-4466-836e-9d1762ee279f",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:00.152+00:00"
+    },
+    "projection": {
+      "policy_id": "d416813c-d997-4466-836e-9d1762ee279f",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 2731178.02, \"name\": \"Ущерб\", \"currency\": \"RUB\"}, {\"sum\": 2784573.64, \"name\": \"Хищение/угон\", \"currency\": \"RUB\"}], \"DRIVER\": [{\"age\": 49, \"fullName\": \"Крылова Феврония Кузьминична\", \"experience\": 32}, {\"age\": 53, \"fullName\": \"Михеева Елена Ефимовна\", \"experience\": 24}, {\"age\": 51, \"fullName\": \"Алла Максимовна Зимина\", \"experience\": 17}], \"OPTION\": {\"name\": \"Аварийный комиссар\", \"enabled\": true}, \"version\": 1, \"policyId\": \"d416813c-d997-4466-836e-9d1762ee279f\", \"POLICY_HEADER\": {\"line\": \"KASKO\", \"number\": \"548-24-488169-26\", \"status\": \"Действует\", \"endDate\": \"2027-08-28\", \"premium\": {\"amount\": 16521.67, \"currency\": \"RUB\"}, \"issueDate\": \"2026-08-28\", \"startDate\": \"2026-08-28\"}, \"POLICY_HOLDER\": {\"fullName\": \"Прасковья Константиновна Баранова\", \"birthDate\": \"1995-04-07\"}, \"SALES_CONTEXT\": {\"channel\": \"Direct Интернет\", \"manager\": \"Ирина Ниловна Бобылева\"}, \"INSURED_OBJECT\": {\"vin\": \"BL72079219219DCAM\", \"year\": 2022, \"brand\": \"KIA\", \"model\": \"MODEL JRTR\", \"owner\": \"Акулина Георгиевна Кузьмина\", \"power\": 290}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:00.130+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1,
+      "DRIVER": 3,
+      "RISK": 2,
+      "OPTION": 1
+    },
+    "actualRelations": {
+      "RISK": 2,
+      "DRIVER": 3,
+      "OPTION": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 7,
+    "line": "KASKO",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "6a1d8af0-e60f-4340-be2d-ab0c9e2e2a8f",
+    "created": {
+      "policyId": "6a1d8af0-e60f-4340-be2d-ab0c9e2e2a8f",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "6a1d8af0-e60f-4340-be2d-ab0c9e2e2a8f",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:00.407+00:00"
+    },
+    "projection": {
+      "policy_id": "6a1d8af0-e60f-4340-be2d-ab0c9e2e2a8f",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 2299620.73, \"name\": \"Ущерб\", \"currency\": \"RUB\"}, {\"sum\": 440503.2, \"name\": \"Хищение/угон\", \"currency\": \"RUB\"}], \"DRIVER\": {\"age\": 52, \"fullName\": \"Архипова Фаина Харитоновна\", \"experience\": 25}, \"OPTION\": {\"name\": \"Аварийный комиссар\", \"enabled\": true}, \"version\": 1, \"policyId\": \"6a1d8af0-e60f-4340-be2d-ab0c9e2e2a8f\", \"POLICY_HEADER\": {\"line\": \"KASKO\", \"number\": \"797-56-566263-26\", \"status\": \"Действует\", \"endDate\": \"2027-10-27\", \"premium\": {\"amount\": 47130.58, \"currency\": \"RUB\"}, \"issueDate\": \"2026-10-27\", \"startDate\": \"2026-10-27\"}, \"POLICY_HOLDER\": {\"fullName\": \"Шарапов Антип Виленович\", \"birthDate\": \"1984-06-07\"}, \"SALES_CONTEXT\": {\"channel\": \"Розничные посредники\", \"manager\": \"Казакова Евгения Наумовна\"}, \"INSURED_OBJECT\": {\"vin\": \"RT11856156214GFGA\", \"year\": 2018, \"brand\": \"KIA\", \"model\": \"MODEL FCTO\", \"owner\": \"Емельян Ефимьевич Шестаков\", \"power\": 219}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:00.385+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1,
+      "DRIVER": 1,
+      "RISK": 2,
+      "OPTION": 1
+    },
+    "actualRelations": {
+      "RISK": 2,
+      "DRIVER": 1,
+      "OPTION": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 8,
+    "line": "KASKO",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "24520a66-a9b5-45fb-9275-33f4afdf6496",
+    "created": {
+      "policyId": "24520a66-a9b5-45fb-9275-33f4afdf6496",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "24520a66-a9b5-45fb-9275-33f4afdf6496",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:00.663+00:00"
+    },
+    "projection": {
+      "policy_id": "24520a66-a9b5-45fb-9275-33f4afdf6496",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 4077219.19, \"name\": \"Ущерб\", \"currency\": \"RUB\"}, {\"sum\": 1113067.09, \"name\": \"Хищение/угон\", \"currency\": \"RUB\"}], \"DRIVER\": [{\"age\": 43, \"fullName\": \"Воронова Галина Геннадьевна\", \"experience\": 39}, {\"age\": 60, \"fullName\": \"Рожков Михаил Юльевич\", \"experience\": 35}], \"OPTION\": {\"name\": \"Аварийный комиссар\", \"enabled\": true}, \"version\": 1, \"policyId\": \"24520a66-a9b5-45fb-9275-33f4afdf6496\", \"POLICY_HEADER\": {\"line\": \"KASKO\", \"number\": \"919-98-678890-26\", \"status\": \"Действует\", \"endDate\": \"2027-10-01\", \"premium\": {\"amount\": 35940.42, \"currency\": \"RUB\"}, \"issueDate\": \"2026-10-01\", \"startDate\": \"2026-10-01\"}, \"POLICY_HOLDER\": {\"fullName\": \"Пелагея Валентиновна Наумова\", \"birthDate\": \"2001-01-19\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Зимина Лукия Кузьминична\"}, \"INSURED_OBJECT\": {\"vin\": \"RI21561549782DZXP\", \"year\": 2018, \"brand\": \"KIA\", \"model\": \"MODEL JTGU\", \"owner\": \"Киселев Афанасий Ерофеевич\", \"power\": 212}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:00.640+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1,
+      "DRIVER": 2,
+      "RISK": 2,
+      "OPTION": 1
+    },
+    "actualRelations": {
+      "RISK": 2,
+      "DRIVER": 2,
+      "OPTION": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 9,
+    "line": "MORTGAGE",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "eb50727b-6f38-4bb5-80d1-e1747b8767f5",
+    "created": {
+      "policyId": "eb50727b-6f38-4bb5-80d1-e1747b8767f5",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "eb50727b-6f38-4bb5-80d1-e1747b8767f5",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:00.916+00:00"
+    },
+    "projection": {
+      "policy_id": "eb50727b-6f38-4bb5-80d1-e1747b8767f5",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 4828592.95, \"name\": \"Пожар\", \"currency\": \"RUB\", \"objectId\": \"4c9d0017-4111-4c92-8e40-c09d8c2ba8de\"}, {\"sum\": 978655.58, \"name\": \"Залив\", \"currency\": \"RUB\", \"objectId\": \"4c9d0017-4111-4c92-8e40-c09d8c2ba8de\"}, {\"sum\": 3437661.63, \"name\": \"Противоправные действия третьих лиц\", \"currency\": \"RUB\", \"objectId\": \"4c9d0017-4111-4c92-8e40-c09d8c2ba8de\"}, {\"sum\": 3052204.91, \"name\": \"Пожар\", \"currency\": \"RUB\", \"objectId\": \"631d0c08-8d74-4745-9c63-e3951386f436\"}, {\"sum\": 2714983.66, \"name\": \"Залив\", \"currency\": \"RUB\", \"objectId\": \"631d0c08-8d74-4745-9c63-e3951386f436\"}, {\"sum\": 1687355.66, \"name\": \"Противоправные действия третьих лиц\", \"currency\": \"RUB\", \"objectId\": \"631d0c08-8d74-4745-9c63-e3951386f436\"}], \"version\": 1, \"policyId\": \"eb50727b-6f38-4bb5-80d1-e1747b8767f5\", \"POLICY_HEADER\": {\"line\": \"MORTGAGE\", \"number\": \"384-30-204700-26\", \"status\": \"Действует\", \"endDate\": \"2027-10-29\", \"premium\": {\"amount\": 43844.21, \"currency\": \"RUB\"}, \"issueDate\": \"2026-10-29\", \"startDate\": \"2026-10-29\"}, \"POLICY_HOLDER\": {\"fullName\": \"Некрасов Милий Иосипович\", \"birthDate\": \"1957-09-01\"}, \"SALES_CONTEXT\": {\"channel\": \"Розничные посредники\", \"manager\": \"Кошелева Ангелина Феликсовна\"}, \"INSURED_OBJECT\": [{\"type\": \"Квартира\", \"address\": \"к. Рубцовск, алл. Энтузиастов, д. 8, 142714\", \"objectId\": \"4c9d0017-4111-4c92-8e40-c09d8c2ba8de\"}, {\"type\": \"Земля\", \"address\": \"к. Анапа, ш. Абрикосовое, д. 90 к. 969, 260011\", \"objectId\": \"631d0c08-8d74-4745-9c63-e3951386f436\"}], \"INSURED_PERSON\": {\"fullName\": \"Зинаида Матвеевна Александрова\", \"birthDate\": \"2006-11-04\"}, \"MORTGAGE_ATTRIBUTES\": {\"name\": \"Газпромбанк\", \"creditEndDate\": \"2036-09-28\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:00.894+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "MORTGAGE_ATTRIBUTES": 1,
+      "INSURED_OBJECT": 2,
+      "RISK": 6,
+      "INSURED_PERSON": 1
+    },
+    "actualRelations": {
+      "RISK": 6,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 2,
+      "INSURED_PERSON": 1,
+      "MORTGAGE_ATTRIBUTES": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 10,
+    "line": "MORTGAGE",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "b47de5cc-d3c6-4fe8-bb80-2b09453d76fc",
+    "created": {
+      "policyId": "b47de5cc-d3c6-4fe8-bb80-2b09453d76fc",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "b47de5cc-d3c6-4fe8-bb80-2b09453d76fc",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:01.171+00:00"
+    },
+    "projection": {
+      "policy_id": "b47de5cc-d3c6-4fe8-bb80-2b09453d76fc",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 4421544.06, \"name\": \"Пожар\", \"currency\": \"RUB\", \"objectId\": \"c211c8fc-87ae-4263-a863-a2f24c860608\"}, {\"sum\": 2072568.77, \"name\": \"Залив\", \"currency\": \"RUB\", \"objectId\": \"c211c8fc-87ae-4263-a863-a2f24c860608\"}, {\"sum\": 3209275.06, \"name\": \"Противоправные действия третьих лиц\", \"currency\": \"RUB\", \"objectId\": \"c211c8fc-87ae-4263-a863-a2f24c860608\"}, {\"sum\": 3543425.58, \"name\": \"Пожар\", \"currency\": \"RUB\", \"objectId\": \"b5739307-c5e5-46ec-97c8-8d64deafb009\"}, {\"sum\": 2946475.51, \"name\": \"Залив\", \"currency\": \"RUB\", \"objectId\": \"b5739307-c5e5-46ec-97c8-8d64deafb009\"}, {\"sum\": 832295.78, \"name\": \"Противоправные действия третьих лиц\", \"currency\": \"RUB\", \"objectId\": \"b5739307-c5e5-46ec-97c8-8d64deafb009\"}], \"version\": 1, \"policyId\": \"b47de5cc-d3c6-4fe8-bb80-2b09453d76fc\", \"POLICY_HEADER\": {\"line\": \"MORTGAGE\", \"number\": \"357-14-762344-26\", \"status\": \"Действует\", \"endDate\": \"2027-09-22\", \"premium\": {\"amount\": 30404.29, \"currency\": \"RUB\"}, \"issueDate\": \"2026-09-22\", \"startDate\": \"2026-09-22\"}, \"POLICY_HOLDER\": {\"fullName\": \"Баранова Василиса Архиповна\", \"birthDate\": \"1972-11-20\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Виктория Дмитриевна Третьякова\"}, \"INSURED_OBJECT\": [{\"type\": \"Квартира\", \"address\": \"д. Бийск, пер. Вольный, д. 9/8 к. 8, 221438\", \"objectId\": \"c211c8fc-87ae-4263-a863-a2f24c860608\"}, {\"type\": \"Земля\", \"address\": \"клх Ряжск, бул. Больничный, д. 8/3 стр. 3, 302924\", \"objectId\": \"b5739307-c5e5-46ec-97c8-8d64deafb009\"}], \"INSURED_PERSON\": {\"fullName\": \"Максим Феодосьевич Дмитриев\", \"birthDate\": \"1978-03-14\"}, \"MORTGAGE_ATTRIBUTES\": {\"name\": \"Газпромбанк\", \"creditEndDate\": \"2031-09-30\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:01.149+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "MORTGAGE_ATTRIBUTES": 1,
+      "INSURED_OBJECT": 2,
+      "RISK": 6,
+      "INSURED_PERSON": 1
+    },
+    "actualRelations": {
+      "RISK": 6,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 2,
+      "INSURED_PERSON": 1,
+      "MORTGAGE_ATTRIBUTES": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 11,
+    "line": "MORTGAGE",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "84286374-c792-4885-b311-6ffc3a92b62c",
+    "created": {
+      "policyId": "84286374-c792-4885-b311-6ffc3a92b62c",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "84286374-c792-4885-b311-6ffc3a92b62c",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:01.427+00:00"
+    },
+    "projection": {
+      "policy_id": "84286374-c792-4885-b311-6ffc3a92b62c",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 1633521.5, \"name\": \"Пожар\", \"currency\": \"RUB\", \"objectId\": \"9cab29f0-fefc-4c78-8469-63b3b105028a\"}, {\"sum\": 1487831.79, \"name\": \"Залив\", \"currency\": \"RUB\", \"objectId\": \"9cab29f0-fefc-4c78-8469-63b3b105028a\"}, {\"sum\": 2767115.35, \"name\": \"Противоправные действия третьих лиц\", \"currency\": \"RUB\", \"objectId\": \"9cab29f0-fefc-4c78-8469-63b3b105028a\"}, {\"sum\": 2040058.94, \"name\": \"Пожар\", \"currency\": \"RUB\", \"objectId\": \"caa94081-c0c9-4d10-9c2c-6dc487e3fea8\"}, {\"sum\": 1888277.45, \"name\": \"Залив\", \"currency\": \"RUB\", \"objectId\": \"caa94081-c0c9-4d10-9c2c-6dc487e3fea8\"}, {\"sum\": 4018280.35, \"name\": \"Противоправные действия третьих лиц\", \"currency\": \"RUB\", \"objectId\": \"caa94081-c0c9-4d10-9c2c-6dc487e3fea8\"}], \"version\": 1, \"policyId\": \"84286374-c792-4885-b311-6ffc3a92b62c\", \"POLICY_HEADER\": {\"line\": \"MORTGAGE\", \"number\": \"591-29-969478-26\", \"status\": \"Действует\", \"endDate\": \"2027-10-29\", \"premium\": {\"amount\": 27591.65, \"currency\": \"RUB\"}, \"issueDate\": \"2026-10-29\", \"startDate\": \"2026-10-29\"}, \"POLICY_HOLDER\": {\"fullName\": \"Кулаков Павел Иосифович\", \"birthDate\": \"1989-07-08\"}, \"SALES_CONTEXT\": {\"channel\": \"Розничные посредники\", \"manager\": \"Фотий Германович Кошелев\"}, \"INSURED_OBJECT\": [{\"type\": \"Квартира\", \"address\": \"с. Петропавловск-Камчатский, алл. Радужная, д. 255 стр. 7, 050414\", \"objectId\": \"9cab29f0-fefc-4c78-8469-63b3b105028a\"}, {\"type\": \"Земля\", \"address\": \"ст. Калач, алл. Весенняя, д. 6 стр. 58, 972081\", \"objectId\": \"caa94081-c0c9-4d10-9c2c-6dc487e3fea8\"}], \"INSURED_PERSON\": {\"fullName\": \"Симонова Мария Кузьминична\", \"birthDate\": \"2000-10-06\"}, \"MORTGAGE_ATTRIBUTES\": {\"name\": \"Газпромбанк\", \"creditEndDate\": \"2041-09-27\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:01.404+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "MORTGAGE_ATTRIBUTES": 1,
+      "INSURED_OBJECT": 2,
+      "RISK": 6,
+      "INSURED_PERSON": 1
+    },
+    "actualRelations": {
+      "RISK": 6,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 2,
+      "INSURED_PERSON": 1,
+      "MORTGAGE_ATTRIBUTES": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 12,
+    "line": "PROPERTY",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "020ce32e-7baf-43fe-a59c-dd8d02a632bd",
+    "created": {
+      "policyId": "020ce32e-7baf-43fe-a59c-dd8d02a632bd",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "020ce32e-7baf-43fe-a59c-dd8d02a632bd",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:01.681+00:00"
+    },
+    "projection": {
+      "policy_id": "020ce32e-7baf-43fe-a59c-dd8d02a632bd",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 4035302.39, \"name\": \"Кража\", \"currency\": \"RUB\", \"objectId\": \"37128cfd-75c1-4815-bbca-b2e3f3a6d35c\"}, {\"sum\": 4693333.35, \"name\": \"Повреждение водой\", \"currency\": \"RUB\", \"objectId\": \"37128cfd-75c1-4815-bbca-b2e3f3a6d35c\"}, {\"sum\": 3776826.88, \"name\": \"Кража\", \"currency\": \"RUB\", \"objectId\": \"5956397a-212e-46a5-a1d8-87539f20c70d\"}, {\"sum\": 4515042.41, \"name\": \"Повреждение водой\", \"currency\": \"RUB\", \"objectId\": \"5956397a-212e-46a5-a1d8-87539f20c70d\"}], \"version\": 1, \"policyId\": \"020ce32e-7baf-43fe-a59c-dd8d02a632bd\", \"POLICY_HEADER\": {\"line\": \"PROPERTY\", \"number\": \"444-10-862183-26\", \"status\": \"Действует\", \"endDate\": \"2027-09-02\", \"premium\": {\"amount\": 16964.0, \"currency\": \"RUB\"}, \"issueDate\": \"2026-09-02\", \"startDate\": \"2026-09-02\"}, \"POLICY_HOLDER\": {\"fullName\": \"Юлия Григорьевна Лаврентьева\", \"birthDate\": \"1961-11-27\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Кузнецова Кира Валентиновна\"}, \"INSURED_OBJECT\": [{\"name\": \"Внутренняя отделка\", \"objectId\": \"37128cfd-75c1-4815-bbca-b2e3f3a6d35c\"}, {\"name\": \"Движимое имущество\", \"objectId\": \"5956397a-212e-46a5-a1d8-87539f20c70d\"}], \"PROPERTY_ATTRIBUTES\": {\"address\": \"ст. Калязин, алл. Прудовая, д. 4 к. 5/7, 497861\", \"beneficiary\": \"Лукьян Архипович Туров\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:01.660+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "PROPERTY_ATTRIBUTES": 1,
+      "INSURED_OBJECT": 2,
+      "RISK": 4
+    },
+    "actualRelations": {
+      "RISK": 4,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 2,
+      "PROPERTY_ATTRIBUTES": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 13,
+    "line": "PROPERTY",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "123b5b71-a6cc-4202-81c0-619a7e6c94a7",
+    "created": {
+      "policyId": "123b5b71-a6cc-4202-81c0-619a7e6c94a7",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "123b5b71-a6cc-4202-81c0-619a7e6c94a7",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:01.934+00:00"
+    },
+    "projection": {
+      "policy_id": "123b5b71-a6cc-4202-81c0-619a7e6c94a7",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 1925855.22, \"name\": \"Кража\", \"currency\": \"RUB\", \"objectId\": \"3618f26d-35da-467c-92ad-5fd0cebb38e7\"}, {\"sum\": 731477.1, \"name\": \"Повреждение водой\", \"currency\": \"RUB\", \"objectId\": \"3618f26d-35da-467c-92ad-5fd0cebb38e7\"}, {\"sum\": 791658.91, \"name\": \"Кража\", \"currency\": \"RUB\", \"objectId\": \"5c77634a-ae0f-4d60-8d84-45d07e3c3e19\"}, {\"sum\": 1401936.14, \"name\": \"Повреждение водой\", \"currency\": \"RUB\", \"objectId\": \"5c77634a-ae0f-4d60-8d84-45d07e3c3e19\"}], \"version\": 1, \"policyId\": \"123b5b71-a6cc-4202-81c0-619a7e6c94a7\", \"POLICY_HEADER\": {\"line\": \"PROPERTY\", \"number\": \"742-63-716630-26\", \"status\": \"Действует\", \"endDate\": \"2027-08-16\", \"premium\": {\"amount\": 25285.68, \"currency\": \"RUB\"}, \"issueDate\": \"2026-08-16\", \"startDate\": \"2026-08-16\"}, \"POLICY_HOLDER\": {\"fullName\": \"Журавлева Любовь Захаровна\", \"birthDate\": \"1995-06-13\"}, \"SALES_CONTEXT\": {\"channel\": \"Bancassurance\", \"manager\": \"г-н Соловьев Авдей Гурьевич\"}, \"INSURED_OBJECT\": [{\"name\": \"Внутренняя отделка\", \"objectId\": \"3618f26d-35da-467c-92ad-5fd0cebb38e7\"}, {\"name\": \"Движимое имущество\", \"objectId\": \"5c77634a-ae0f-4d60-8d84-45d07e3c3e19\"}], \"PROPERTY_ATTRIBUTES\": {\"address\": \"д. Раменское, ш. Советов, д. 6, 264415\", \"beneficiary\": \"Агата Игоревна Меркушева\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:01.913+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "PROPERTY_ATTRIBUTES": 1,
+      "INSURED_OBJECT": 2,
+      "RISK": 4
+    },
+    "actualRelations": {
+      "RISK": 4,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 2,
+      "PROPERTY_ATTRIBUTES": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 14,
+    "line": "PROPERTY",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "b8e95462-c77e-4a34-9991-3083b7cbd9a6",
+    "created": {
+      "policyId": "b8e95462-c77e-4a34-9991-3083b7cbd9a6",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "b8e95462-c77e-4a34-9991-3083b7cbd9a6",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:02.185+00:00"
+    },
+    "projection": {
+      "policy_id": "b8e95462-c77e-4a34-9991-3083b7cbd9a6",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 667405.79, \"name\": \"Кража\", \"currency\": \"RUB\", \"objectId\": \"4be29c50-e75b-4050-80c5-1e8af48b5f1f\"}, {\"sum\": 880114.79, \"name\": \"Повреждение водой\", \"currency\": \"RUB\", \"objectId\": \"4be29c50-e75b-4050-80c5-1e8af48b5f1f\"}, {\"sum\": 1340463.33, \"name\": \"Кража\", \"currency\": \"RUB\", \"objectId\": \"949e3297-1b2a-4919-ae20-adb173a4d25d\"}, {\"sum\": 2257209.2, \"name\": \"Повреждение водой\", \"currency\": \"RUB\", \"objectId\": \"949e3297-1b2a-4919-ae20-adb173a4d25d\"}], \"version\": 1, \"policyId\": \"b8e95462-c77e-4a34-9991-3083b7cbd9a6\", \"POLICY_HEADER\": {\"line\": \"PROPERTY\", \"number\": \"897-13-495658-26\", \"status\": \"Действует\", \"endDate\": \"2027-08-22\", \"premium\": {\"amount\": 31305.72, \"currency\": \"RUB\"}, \"issueDate\": \"2026-08-22\", \"startDate\": \"2026-08-22\"}, \"POLICY_HOLDER\": {\"fullName\": \"Беспалова Анна Афанасьевна\", \"birthDate\": \"1993-02-12\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Кириллов Устин Фёдорович\"}, \"INSURED_OBJECT\": [{\"name\": \"Внутренняя отделка\", \"objectId\": \"4be29c50-e75b-4050-80c5-1e8af48b5f1f\"}, {\"name\": \"Движимое имущество\", \"objectId\": \"949e3297-1b2a-4919-ae20-adb173a4d25d\"}], \"PROPERTY_ATTRIBUTES\": {\"address\": \"клх Волхов, наб. Станционная, д. 66 стр. 935, 593496\", \"beneficiary\": \"Воронцов Панфил Ярославович\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:02.166+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "PROPERTY_ATTRIBUTES": 1,
+      "INSURED_OBJECT": 2,
+      "RISK": 4
+    },
+    "actualRelations": {
+      "RISK": 4,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_OBJECT": 2,
+      "PROPERTY_ATTRIBUTES": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 15,
+    "line": "NS",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "8c09a9be-ca13-473b-96f9-0fff55737b0e",
+    "created": {
+      "policyId": "8c09a9be-ca13-473b-96f9-0fff55737b0e",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "8c09a9be-ca13-473b-96f9-0fff55737b0e",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:02.440+00:00"
+    },
+    "projection": {
+      "policy_id": "8c09a9be-ca13-473b-96f9-0fff55737b0e",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 4260384.2, \"name\": \"Смерть НС\", \"currency\": \"RUB\"}, {\"sum\": 752405.53, \"name\": \"Инвалидность НС\", \"currency\": \"RUB\"}, {\"sum\": 3386408.21, \"name\": \"Временная нетрудоспособность НС\", \"currency\": \"RUB\"}], \"version\": 1, \"COVERAGE\": {\"name\": \"Только работа\", \"sport\": \"Футбол\"}, \"policyId\": \"8c09a9be-ca13-473b-96f9-0fff55737b0e\", \"POLICY_HEADER\": {\"line\": \"NS\", \"number\": \"264-21-726485-26\", \"status\": \"Действует\", \"endDate\": \"2027-08-29\", \"premium\": {\"amount\": 37262.19, \"currency\": \"RUB\"}, \"issueDate\": \"2026-08-29\", \"startDate\": \"2026-08-29\"}, \"POLICY_HOLDER\": {\"fullName\": \"Валерий Виленович Хохлов\", \"birthDate\": \"1957-09-28\"}, \"SALES_CONTEXT\": {\"channel\": \"Розничные посредники\", \"manager\": \"Спиридон Изотович Ширяев\"}, \"INSURED_PERSON\": {\"fullName\": \"Тимофей Валерианович Яковлев\", \"birthDate\": \"1994-11-29\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:02.420+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1,
+      "COVERAGE": 1,
+      "RISK": 3
+    },
+    "actualRelations": {
+      "RISK": 3,
+      "COVERAGE": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 16,
+    "line": "NS",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "9b285e0f-ad65-4fdd-9d2d-34fa82fe942a",
+    "created": {
+      "policyId": "9b285e0f-ad65-4fdd-9d2d-34fa82fe942a",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "9b285e0f-ad65-4fdd-9d2d-34fa82fe942a",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:02.682+00:00"
+    },
+    "projection": {
+      "policy_id": "9b285e0f-ad65-4fdd-9d2d-34fa82fe942a",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 4408959.05, \"name\": \"Смерть НС\", \"currency\": \"RUB\"}, {\"sum\": 3804194.86, \"name\": \"Инвалидность НС\", \"currency\": \"RUB\"}, {\"sum\": 4633195.34, \"name\": \"Временная нетрудоспособность НС\", \"currency\": \"RUB\"}], \"version\": 1, \"COVERAGE\": {\"name\": \"24 часа\", \"sport\": null}, \"policyId\": \"9b285e0f-ad65-4fdd-9d2d-34fa82fe942a\", \"POLICY_HEADER\": {\"line\": \"NS\", \"number\": \"359-64-102688-26\", \"status\": \"Действует\", \"endDate\": \"2027-10-22\", \"premium\": {\"amount\": 49334.24, \"currency\": \"RUB\"}, \"issueDate\": \"2026-10-22\", \"startDate\": \"2026-10-22\"}, \"POLICY_HOLDER\": {\"fullName\": \"Архипова Пелагея Богдановна\", \"birthDate\": \"1976-12-20\"}, \"SALES_CONTEXT\": {\"channel\": \"Bancassurance\", \"manager\": \"Русакова Лукия Мироновна\"}, \"INSURED_PERSON\": {\"fullName\": \"Оксана Святославовна Зиновьева\", \"birthDate\": \"1972-02-19\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:02.672+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1,
+      "COVERAGE": 1,
+      "RISK": 3
+    },
+    "actualRelations": {
+      "RISK": 3,
+      "COVERAGE": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 17,
+    "line": "NS",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "5efd5409-3dbe-46c5-997a-6c77924e9d5d",
+    "created": {
+      "policyId": "5efd5409-3dbe-46c5-997a-6c77924e9d5d",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "5efd5409-3dbe-46c5-997a-6c77924e9d5d",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:03.201+00:00"
+    },
+    "projection": {
+      "policy_id": "5efd5409-3dbe-46c5-997a-6c77924e9d5d",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 4807853.11, \"name\": \"Смерть НС\", \"currency\": \"RUB\"}, {\"sum\": 1560517.79, \"name\": \"Инвалидность НС\", \"currency\": \"RUB\"}, {\"sum\": 2270695.1, \"name\": \"Временная нетрудоспособность НС\", \"currency\": \"RUB\"}], \"version\": 1, \"COVERAGE\": {\"name\": \"24 часа\", \"sport\": \"Плавание\"}, \"policyId\": \"5efd5409-3dbe-46c5-997a-6c77924e9d5d\", \"POLICY_HEADER\": {\"line\": \"NS\", \"number\": \"948-12-811097-26\", \"status\": \"Действует\", \"endDate\": \"2027-09-22\", \"premium\": {\"amount\": 41875.75, \"currency\": \"RUB\"}, \"issueDate\": \"2026-09-22\", \"startDate\": \"2026-09-22\"}, \"POLICY_HOLDER\": {\"fullName\": \"Беспалов Марк Артурович\", \"birthDate\": \"1960-09-07\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Авдеева Ия Аскольдовна\"}, \"INSURED_PERSON\": {\"fullName\": \"Оксана Борисовна Макарова\", \"birthDate\": \"1997-04-16\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:03.177+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1,
+      "COVERAGE": 1,
+      "RISK": 3
+    },
+    "actualRelations": {
+      "RISK": 3,
+      "COVERAGE": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 18,
+    "line": "KNS",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "1052dcd2-c298-42d9-b543-d6defb7c94be",
+    "created": {
+      "policyId": "1052dcd2-c298-42d9-b543-d6defb7c94be",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "1052dcd2-c298-42d9-b543-d6defb7c94be",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:03.702+00:00"
+    },
+    "projection": {
+      "policy_id": "1052dcd2-c298-42d9-b543-d6defb7c94be",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 192290.09, \"name\": \"Смерть НС\", \"currency\": \"RUB\"}, {\"sum\": 367879.8, \"name\": \"Инвалидность НС\", \"currency\": \"RUB\"}, {\"sum\": 2094220.02, \"name\": \"Временная нетрудоспособность НС\", \"currency\": \"RUB\"}], \"PROGRAM\": {\"name\": \"НС Интернет\", \"agreementId\": 755}, \"version\": 1, \"COVERAGE\": {\"name\": \"24 часа\", \"sport\": null}, \"policyId\": \"1052dcd2-c298-42d9-b543-d6defb7c94be\", \"POLICY_HEADER\": {\"line\": \"KNS\", \"number\": \"553-88-290062-26\", \"status\": \"Действует\", \"endDate\": \"2027-08-03\", \"premium\": {\"amount\": 5720.98, \"currency\": \"RUB\"}, \"issueDate\": \"2026-08-03\", \"startDate\": \"2026-08-03\"}, \"POLICY_HOLDER\": {\"fullName\": \"Николаева Дарья Николаевна\", \"birthDate\": \"1984-09-20\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Мухина Тамара Леоновна\"}, \"INSURED_PERSON\": {\"fullName\": \"Куприян Игнатьевич Корнилов\", \"birthDate\": \"1982-10-04\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:03.682+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1,
+      "COVERAGE": 1,
+      "RISK": 3,
+      "PROGRAM": 1
+    },
+    "actualRelations": {
+      "RISK": 3,
+      "PROGRAM": 1,
+      "COVERAGE": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 19,
+    "line": "KNS",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "e950d276-805d-446f-ae22-3421c078edff",
+    "created": {
+      "policyId": "e950d276-805d-446f-ae22-3421c078edff",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "e950d276-805d-446f-ae22-3421c078edff",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:03.959+00:00"
+    },
+    "projection": {
+      "policy_id": "e950d276-805d-446f-ae22-3421c078edff",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 3540469.35, \"name\": \"Смерть НС\", \"currency\": \"RUB\"}, {\"sum\": 3467098.72, \"name\": \"Инвалидность НС\", \"currency\": \"RUB\"}, {\"sum\": 2533865.61, \"name\": \"Временная нетрудоспособность НС\", \"currency\": \"RUB\"}], \"PROGRAM\": {\"name\": \"НС Интернет\", \"agreementId\": 150}, \"version\": 1, \"COVERAGE\": {\"name\": \"24 часа\", \"sport\": \"Футбол\"}, \"policyId\": \"e950d276-805d-446f-ae22-3421c078edff\", \"POLICY_HEADER\": {\"line\": \"KNS\", \"number\": \"354-90-715424-26\", \"status\": \"Действует\", \"endDate\": \"2027-10-22\", \"premium\": {\"amount\": 16409.82, \"currency\": \"RUB\"}, \"issueDate\": \"2026-10-22\", \"startDate\": \"2026-10-22\"}, \"POLICY_HOLDER\": {\"fullName\": \"Викентий Ефстафьевич Фомичев\", \"birthDate\": \"1980-09-25\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Нина Феликсовна Орехова\"}, \"INSURED_PERSON\": {\"fullName\": \"Абрамов Давыд Ааронович\", \"birthDate\": \"1969-07-26\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:03.937+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1,
+      "COVERAGE": 1,
+      "RISK": 3,
+      "PROGRAM": 1
+    },
+    "actualRelations": {
+      "RISK": 3,
+      "PROGRAM": 1,
+      "COVERAGE": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  },
+  {
+    "n": 20,
+    "line": "KNS",
+    "ok": true,
+    "stage": "validation",
+    "policyId": "4837e542-81f5-4e57-8784-aabb27f28676",
+    "created": {
+      "policyId": "4837e542-81f5-4e57-8784-aabb27f28676",
+      "version": 1,
+      "state": "TRANSIT"
+    },
+    "writeStatus": {
+      "policy_id": "4837e542-81f5-4e57-8784-aabb27f28676",
+      "current_version": 1,
+      "state": "READY",
+      "updated_at": "2026-10-01T15:23:04.213+00:00"
+    },
+    "projection": {
+      "policy_id": "4837e542-81f5-4e57-8784-aabb27f28676",
+      "version": 1,
+      "document": {
+        "type": "jsonb",
+        "value": "{\"RISK\": [{\"sum\": 2286972.27, \"name\": \"Смерть НС\", \"currency\": \"RUB\"}, {\"sum\": 3281653.9, \"name\": \"Инвалидность НС\", \"currency\": \"RUB\"}, {\"sum\": 1117830.02, \"name\": \"Временная нетрудоспособность НС\", \"currency\": \"RUB\"}], \"PROGRAM\": {\"name\": \"НС Интернет\", \"agreementId\": 409}, \"version\": 1, \"COVERAGE\": {\"name\": \"Только работа\", \"sport\": \"Плавание\"}, \"policyId\": \"4837e542-81f5-4e57-8784-aabb27f28676\", \"POLICY_HEADER\": {\"line\": \"KNS\", \"number\": \"654-13-860279-26\", \"status\": \"Действует\", \"endDate\": \"2027-08-20\", \"premium\": {\"amount\": 34944.71, \"currency\": \"RUB\"}, \"issueDate\": \"2026-08-20\", \"startDate\": \"2026-08-20\"}, \"POLICY_HOLDER\": {\"fullName\": \"Елисей Ерофеевич Андреев\", \"birthDate\": \"1991-03-27\"}, \"SALES_CONTEXT\": {\"channel\": \"Брокеры\", \"manager\": \"Полина Геннадиевна Мельникова\"}, \"INSURED_PERSON\": {\"fullName\": \"Татьяна Алексеевна Гордеева\", \"birthDate\": \"1960-02-16\"}}",
+        "null": false
+      },
+      "updated_at": "2026-10-01T15:23:04.192+00:00"
+    },
+    "expectedRelations": {
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1,
+      "COVERAGE": 1,
+      "RISK": 3,
+      "PROGRAM": 1
+    },
+    "actualRelations": {
+      "RISK": 3,
+      "PROGRAM": 1,
+      "COVERAGE": 1,
+      "POLICY_HEADER": 1,
+      "POLICY_HOLDER": 1,
+      "SALES_CONTEXT": 1,
+      "INSURED_PERSON": 1
+    },
+    "relationDiff": {},
+    "versionCheck": {
+      "write": 1,
+      "projection": 1,
+      "ok": true
+    },
+    "reason": "OK"
+  }
+]

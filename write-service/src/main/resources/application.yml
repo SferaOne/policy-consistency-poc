@@ -1,0 +1,13 @@
+server: { port: 8080 }
+spring:
+  datasource: { url: "${WRITE_DB_URL:jdbc:postgresql://172.18.0.1:7678/policy_v4_wm}", username: "${WRITE_DB_USER:postgres}", password: "${WRITE_DB_PASSWORD:postgres}" }
+  flyway: { enabled: false }
+app:
+  nats: { url: "${NATS_URL:nats://172.20.0.1:4222}" }
+  outbox: { poll-ms: 250 }
+
+  temporal:
+    target: "${TEMPORAL_TARGET:127.0.0.1:7233}"
+    namespace: "${TEMPORAL_NAMESPACE:default}"
+    workflow-id-prefix: "${TEMPORAL_WORKFLOW_ID_PREFIX:}"
+    signal-poll-ms: "${TEMPORAL_SIGNAL_POLL_MS:500}"

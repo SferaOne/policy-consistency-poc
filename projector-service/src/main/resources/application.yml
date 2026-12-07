@@ -1,0 +1,8 @@
+server: { port: 8081 }
+spring:
+  datasource: { url: "${PROJECTION_DB_URL:jdbc:postgresql://172.18.0.1:7678/policy_v4_rm}", username: "${PROJECTION_DB_USER:postgres}", password: "${PROJECTION_DB_PASSWORD:postgres}" }
+  flyway: { enabled: false }
+app:
+  nats: { url: "${NATS_URL:nats://172.20.0.1:4222}" }
+  write-db: { url: "${WRITE_DB_URL:jdbc:postgresql://172.18.0.1:7678/policy_v4_wm}", username: "${WRITE_DB_USER:postgres}", password: "${WRITE_DB_PASSWORD:postgres}" }
+  reconcile-ms: 5000

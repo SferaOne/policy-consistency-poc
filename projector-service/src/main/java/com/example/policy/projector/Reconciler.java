@@ -1,0 +1,3 @@
+package com.example.policy.projector;
+import org.springframework.jdbc.core.JdbcTemplate; import org.springframework.scheduling.annotation.Scheduled; import org.springframework.stereotype.Component;
+@Component class Reconciler { private final JdbcTemplate db; private final ProjectionBuilder builder; Reconciler(JdbcTemplate d,ProjectionBuilder b){db=d;builder=b;} @Scheduled(fixedDelayString="${app.reconcile-ms:5000}") void reconcile(){for(var r:db.queryForList("select policy_id,version from policy_projection"))try{builder.publishReady((java.util.UUID)r.get("policy_id"),((Number)r.get("version")).longValue());}catch(Exception ignored){}} }

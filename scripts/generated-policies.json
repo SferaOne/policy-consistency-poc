@@ -1,0 +1,1690 @@
+[
+  {
+    "source": "faker",
+    "insuranceType": "OSAGO",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "OSAGO",
+          "number": "428-56-982143-26",
+          "status": "Действует",
+          "issueDate": "2026-09-01",
+          "startDate": "2026-09-01",
+          "endDate": "2027-09-01",
+          "premium": {
+            "amount": 26924.29,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Денисов Стоян Тимурович",
+          "birthDate": "2002-12-17"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Розничные посредники",
+          "manager": "Фёкла Владиславовна Пономарева"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "owner": "Анжела Валентиновна Петрова",
+          "brand": "LADA",
+          "model": "MODEL LDYN",
+          "vin": "PV53944635038QECL",
+          "year": 2024,
+          "power": 118
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Сила Антонович Савельев",
+          "age": 24,
+          "experience": 9
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "OSAGO",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "OSAGO",
+          "number": "291-69-497558-26",
+          "status": "Действует",
+          "issueDate": "2026-08-06",
+          "startDate": "2026-08-06",
+          "endDate": "2027-08-06",
+          "premium": {
+            "amount": 11479.12,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Севастьян Валерьевич Киселев",
+          "birthDate": "1999-09-08"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Марина Вячеславовна Родионова"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "owner": "Евдокимова Светлана Ильинична",
+          "brand": "GEELY",
+          "model": "MODEL DFCB",
+          "vin": "PF93798727493MMND",
+          "year": 2019,
+          "power": 145
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Мишина Евфросиния Павловна",
+          "age": 33,
+          "experience": 21
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "тов. Филиппова Татьяна Артемовна",
+          "age": 21,
+          "experience": 15
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "OSAGO",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "OSAGO",
+          "number": "354-43-603187-26",
+          "status": "Действует",
+          "issueDate": "2026-10-11",
+          "startDate": "2026-10-11",
+          "endDate": "2027-10-11",
+          "premium": {
+            "amount": 23178.46,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Третьяков Рубен Чеславович",
+          "birthDate": "1983-05-12"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Bancassurance",
+          "manager": "г-н Григорьев Митофан Феофанович"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "owner": "Октябрина Дмитриевна Данилова",
+          "brand": "TOYOTA",
+          "model": "MODEL IDGW",
+          "vin": "MH67213278432WXMO",
+          "year": 2023,
+          "power": 258
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Шилова Евфросиния Тимофеевна",
+          "age": 23,
+          "experience": 29
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Матвеев Гостомысл Бориславович",
+          "age": 44,
+          "experience": 38
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Олимпиада Геннадиевна Симонова",
+          "age": 61,
+          "experience": 32
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "OSAGO",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "OSAGO",
+          "number": "210-96-617899-26",
+          "status": "Действует",
+          "issueDate": "2026-08-17",
+          "startDate": "2026-08-17",
+          "endDate": "2027-08-17",
+          "premium": {
+            "amount": 19696.03,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Нестеров Денис Викентьевич",
+          "birthDate": "1984-01-13"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Олег Димитриевич Вишняков"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "owner": "Моисеев Ефрем Гурьевич",
+          "brand": "TOYOTA",
+          "model": "MODEL BNZC",
+          "vin": "VU39827287188DSSI",
+          "year": 2026,
+          "power": 125
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Медведева Майя Ефимовна",
+          "age": 53,
+          "experience": 19
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Любосмысл Герасимович Брагин",
+          "age": 23,
+          "experience": 32
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Нонна Вадимовна Исаева",
+          "age": 48,
+          "experience": 2
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "KASKO",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "KASKO",
+          "number": "346-66-803524-26",
+          "status": "Действует",
+          "issueDate": "2026-10-13",
+          "startDate": "2026-10-13",
+          "endDate": "2027-10-13",
+          "premium": {
+            "amount": 29455.56,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Феврония Святославовна Баранова",
+          "birthDate": "2003-11-16"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Розничные посредники",
+          "manager": "Маргарита Филипповна Гусева"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "owner": "Людмила Ивановна Капустина",
+          "brand": "KIA",
+          "model": "MODEL KXBY",
+          "vin": "FM99219254732VEPG",
+          "year": 2022,
+          "power": 267
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Вера Валериевна Агафонова",
+          "age": 57,
+          "experience": 15
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Ипполит Федосьевич Смирнов",
+          "age": 35,
+          "experience": 6
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Ущерб",
+          "sum": 1037929.62,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Хищение/угон",
+          "sum": 1125200.38,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "OPTION",
+        "value": {
+          "name": "Аварийный комиссар",
+          "enabled": false
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "KASKO",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "KASKO",
+          "number": "548-24-488169-26",
+          "status": "Действует",
+          "issueDate": "2026-08-28",
+          "startDate": "2026-08-28",
+          "endDate": "2027-08-28",
+          "premium": {
+            "amount": 16521.67,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Прасковья Константиновна Баранова",
+          "birthDate": "1995-04-07"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Direct Интернет",
+          "manager": "Ирина Ниловна Бобылева"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "owner": "Акулина Георгиевна Кузьмина",
+          "brand": "KIA",
+          "model": "MODEL JRTR",
+          "vin": "BL72079219219DCAM",
+          "year": 2022,
+          "power": 290
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Крылова Феврония Кузьминична",
+          "age": 49,
+          "experience": 32
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Михеева Елена Ефимовна",
+          "age": 53,
+          "experience": 24
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Алла Максимовна Зимина",
+          "age": 51,
+          "experience": 17
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Ущерб",
+          "sum": 2731178.02,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Хищение/угон",
+          "sum": 2784573.64,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "OPTION",
+        "value": {
+          "name": "Аварийный комиссар",
+          "enabled": true
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "KASKO",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "KASKO",
+          "number": "797-56-566263-26",
+          "status": "Действует",
+          "issueDate": "2026-10-27",
+          "startDate": "2026-10-27",
+          "endDate": "2027-10-27",
+          "premium": {
+            "amount": 47130.58,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Шарапов Антип Виленович",
+          "birthDate": "1984-06-07"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Розничные посредники",
+          "manager": "Казакова Евгения Наумовна"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "owner": "Емельян Ефимьевич Шестаков",
+          "brand": "KIA",
+          "model": "MODEL FCTO",
+          "vin": "RT11856156214GFGA",
+          "year": 2018,
+          "power": 219
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Архипова Фаина Харитоновна",
+          "age": 52,
+          "experience": 25
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Ущерб",
+          "sum": 2299620.73,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Хищение/угон",
+          "sum": 440503.2,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "OPTION",
+        "value": {
+          "name": "Аварийный комиссар",
+          "enabled": true
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "KASKO",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "KASKO",
+          "number": "919-98-678890-26",
+          "status": "Действует",
+          "issueDate": "2026-10-01",
+          "startDate": "2026-10-01",
+          "endDate": "2027-10-01",
+          "premium": {
+            "amount": 35940.42,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Пелагея Валентиновна Наумова",
+          "birthDate": "2001-01-19"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Зимина Лукия Кузьминична"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "owner": "Киселев Афанасий Ерофеевич",
+          "brand": "KIA",
+          "model": "MODEL JTGU",
+          "vin": "RI21561549782DZXP",
+          "year": 2018,
+          "power": 212
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Воронова Галина Геннадьевна",
+          "age": 43,
+          "experience": 39
+        }
+      },
+      {
+        "type": "DRIVER",
+        "value": {
+          "fullName": "Рожков Михаил Юльевич",
+          "age": 60,
+          "experience": 35
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Ущерб",
+          "sum": 4077219.19,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Хищение/угон",
+          "sum": 1113067.09,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "OPTION",
+        "value": {
+          "name": "Аварийный комиссар",
+          "enabled": true
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "MORTGAGE",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "MORTGAGE",
+          "number": "384-30-204700-26",
+          "status": "Действует",
+          "issueDate": "2026-10-29",
+          "startDate": "2026-10-29",
+          "endDate": "2027-10-29",
+          "premium": {
+            "amount": 43844.21,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Некрасов Милий Иосипович",
+          "birthDate": "1957-09-01"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Розничные посредники",
+          "manager": "Кошелева Ангелина Феликсовна"
+        }
+      },
+      {
+        "type": "MORTGAGE_ATTRIBUTES",
+        "value": {
+          "name": "Газпромбанк",
+          "creditEndDate": "2036-09-28"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "4c9d0017-4111-4c92-8e40-c09d8c2ba8de",
+          "type": "Квартира",
+          "address": "к. Рубцовск, алл. Энтузиастов, д. 8, 142714"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "4c9d0017-4111-4c92-8e40-c09d8c2ba8de",
+          "name": "Пожар",
+          "sum": 4828592.95,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "4c9d0017-4111-4c92-8e40-c09d8c2ba8de",
+          "name": "Залив",
+          "sum": 978655.58,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "4c9d0017-4111-4c92-8e40-c09d8c2ba8de",
+          "name": "Противоправные действия третьих лиц",
+          "sum": 3437661.63,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "631d0c08-8d74-4745-9c63-e3951386f436",
+          "type": "Земля",
+          "address": "к. Анапа, ш. Абрикосовое, д. 90 к. 969, 260011"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "631d0c08-8d74-4745-9c63-e3951386f436",
+          "name": "Пожар",
+          "sum": 3052204.91,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "631d0c08-8d74-4745-9c63-e3951386f436",
+          "name": "Залив",
+          "sum": 2714983.66,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "631d0c08-8d74-4745-9c63-e3951386f436",
+          "name": "Противоправные действия третьих лиц",
+          "sum": 1687355.66,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "INSURED_PERSON",
+        "value": {
+          "fullName": "Зинаида Матвеевна Александрова",
+          "birthDate": "2006-11-04"
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "MORTGAGE",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "MORTGAGE",
+          "number": "357-14-762344-26",
+          "status": "Действует",
+          "issueDate": "2026-09-22",
+          "startDate": "2026-09-22",
+          "endDate": "2027-09-22",
+          "premium": {
+            "amount": 30404.29,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Баранова Василиса Архиповна",
+          "birthDate": "1972-11-20"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Виктория Дмитриевна Третьякова"
+        }
+      },
+      {
+        "type": "MORTGAGE_ATTRIBUTES",
+        "value": {
+          "name": "Газпромбанк",
+          "creditEndDate": "2031-09-30"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "c211c8fc-87ae-4263-a863-a2f24c860608",
+          "type": "Квартира",
+          "address": "д. Бийск, пер. Вольный, д. 9/8 к. 8, 221438"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "c211c8fc-87ae-4263-a863-a2f24c860608",
+          "name": "Пожар",
+          "sum": 4421544.06,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "c211c8fc-87ae-4263-a863-a2f24c860608",
+          "name": "Залив",
+          "sum": 2072568.77,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "c211c8fc-87ae-4263-a863-a2f24c860608",
+          "name": "Противоправные действия третьих лиц",
+          "sum": 3209275.06,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "b5739307-c5e5-46ec-97c8-8d64deafb009",
+          "type": "Земля",
+          "address": "клх Ряжск, бул. Больничный, д. 8/3 стр. 3, 302924"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "b5739307-c5e5-46ec-97c8-8d64deafb009",
+          "name": "Пожар",
+          "sum": 3543425.58,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "b5739307-c5e5-46ec-97c8-8d64deafb009",
+          "name": "Залив",
+          "sum": 2946475.51,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "b5739307-c5e5-46ec-97c8-8d64deafb009",
+          "name": "Противоправные действия третьих лиц",
+          "sum": 832295.78,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "INSURED_PERSON",
+        "value": {
+          "fullName": "Максим Феодосьевич Дмитриев",
+          "birthDate": "1978-03-14"
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "MORTGAGE",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "MORTGAGE",
+          "number": "591-29-969478-26",
+          "status": "Действует",
+          "issueDate": "2026-10-29",
+          "startDate": "2026-10-29",
+          "endDate": "2027-10-29",
+          "premium": {
+            "amount": 27591.65,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Кулаков Павел Иосифович",
+          "birthDate": "1989-07-08"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Розничные посредники",
+          "manager": "Фотий Германович Кошелев"
+        }
+      },
+      {
+        "type": "MORTGAGE_ATTRIBUTES",
+        "value": {
+          "name": "Газпромбанк",
+          "creditEndDate": "2041-09-27"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "9cab29f0-fefc-4c78-8469-63b3b105028a",
+          "type": "Квартира",
+          "address": "с. Петропавловск-Камчатский, алл. Радужная, д. 255 стр. 7, 050414"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "9cab29f0-fefc-4c78-8469-63b3b105028a",
+          "name": "Пожар",
+          "sum": 1633521.5,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "9cab29f0-fefc-4c78-8469-63b3b105028a",
+          "name": "Залив",
+          "sum": 1487831.79,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "9cab29f0-fefc-4c78-8469-63b3b105028a",
+          "name": "Противоправные действия третьих лиц",
+          "sum": 2767115.35,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "caa94081-c0c9-4d10-9c2c-6dc487e3fea8",
+          "type": "Земля",
+          "address": "ст. Калач, алл. Весенняя, д. 6 стр. 58, 972081"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "caa94081-c0c9-4d10-9c2c-6dc487e3fea8",
+          "name": "Пожар",
+          "sum": 2040058.94,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "caa94081-c0c9-4d10-9c2c-6dc487e3fea8",
+          "name": "Залив",
+          "sum": 1888277.45,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "caa94081-c0c9-4d10-9c2c-6dc487e3fea8",
+          "name": "Противоправные действия третьих лиц",
+          "sum": 4018280.35,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "INSURED_PERSON",
+        "value": {
+          "fullName": "Симонова Мария Кузьминична",
+          "birthDate": "2000-10-06"
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "PROPERTY",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "PROPERTY",
+          "number": "444-10-862183-26",
+          "status": "Действует",
+          "issueDate": "2026-09-02",
+          "startDate": "2026-09-02",
+          "endDate": "2027-09-02",
+          "premium": {
+            "amount": 16964.0,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Юлия Григорьевна Лаврентьева",
+          "birthDate": "1961-11-27"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Кузнецова Кира Валентиновна"
+        }
+      },
+      {
+        "type": "PROPERTY_ATTRIBUTES",
+        "value": {
+          "beneficiary": "Лукьян Архипович Туров",
+          "address": "ст. Калязин, алл. Прудовая, д. 4 к. 5/7, 497861"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "37128cfd-75c1-4815-bbca-b2e3f3a6d35c",
+          "name": "Внутренняя отделка"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "37128cfd-75c1-4815-bbca-b2e3f3a6d35c",
+          "name": "Кража",
+          "sum": 4035302.39,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "37128cfd-75c1-4815-bbca-b2e3f3a6d35c",
+          "name": "Повреждение водой",
+          "sum": 4693333.35,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "5956397a-212e-46a5-a1d8-87539f20c70d",
+          "name": "Движимое имущество"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "5956397a-212e-46a5-a1d8-87539f20c70d",
+          "name": "Кража",
+          "sum": 3776826.88,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "5956397a-212e-46a5-a1d8-87539f20c70d",
+          "name": "Повреждение водой",
+          "sum": 4515042.41,
+          "currency": "RUB"
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "PROPERTY",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "PROPERTY",
+          "number": "742-63-716630-26",
+          "status": "Действует",
+          "issueDate": "2026-08-16",
+          "startDate": "2026-08-16",
+          "endDate": "2027-08-16",
+          "premium": {
+            "amount": 25285.68,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Журавлева Любовь Захаровна",
+          "birthDate": "1995-06-13"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Bancassurance",
+          "manager": "г-н Соловьев Авдей Гурьевич"
+        }
+      },
+      {
+        "type": "PROPERTY_ATTRIBUTES",
+        "value": {
+          "beneficiary": "Агата Игоревна Меркушева",
+          "address": "д. Раменское, ш. Советов, д. 6, 264415"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "3618f26d-35da-467c-92ad-5fd0cebb38e7",
+          "name": "Внутренняя отделка"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "3618f26d-35da-467c-92ad-5fd0cebb38e7",
+          "name": "Кража",
+          "sum": 1925855.22,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "3618f26d-35da-467c-92ad-5fd0cebb38e7",
+          "name": "Повреждение водой",
+          "sum": 731477.1,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "5c77634a-ae0f-4d60-8d84-45d07e3c3e19",
+          "name": "Движимое имущество"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "5c77634a-ae0f-4d60-8d84-45d07e3c3e19",
+          "name": "Кража",
+          "sum": 791658.91,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "5c77634a-ae0f-4d60-8d84-45d07e3c3e19",
+          "name": "Повреждение водой",
+          "sum": 1401936.14,
+          "currency": "RUB"
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "PROPERTY",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "PROPERTY",
+          "number": "897-13-495658-26",
+          "status": "Действует",
+          "issueDate": "2026-08-22",
+          "startDate": "2026-08-22",
+          "endDate": "2027-08-22",
+          "premium": {
+            "amount": 31305.72,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Беспалова Анна Афанасьевна",
+          "birthDate": "1993-02-12"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Кириллов Устин Фёдорович"
+        }
+      },
+      {
+        "type": "PROPERTY_ATTRIBUTES",
+        "value": {
+          "beneficiary": "Воронцов Панфил Ярославович",
+          "address": "клх Волхов, наб. Станционная, д. 66 стр. 935, 593496"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "4be29c50-e75b-4050-80c5-1e8af48b5f1f",
+          "name": "Внутренняя отделка"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "4be29c50-e75b-4050-80c5-1e8af48b5f1f",
+          "name": "Кража",
+          "sum": 667405.79,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "4be29c50-e75b-4050-80c5-1e8af48b5f1f",
+          "name": "Повреждение водой",
+          "sum": 880114.79,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "INSURED_OBJECT",
+        "value": {
+          "objectId": "949e3297-1b2a-4919-ae20-adb173a4d25d",
+          "name": "Движимое имущество"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "949e3297-1b2a-4919-ae20-adb173a4d25d",
+          "name": "Кража",
+          "sum": 1340463.33,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "objectId": "949e3297-1b2a-4919-ae20-adb173a4d25d",
+          "name": "Повреждение водой",
+          "sum": 2257209.2,
+          "currency": "RUB"
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "NS",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "NS",
+          "number": "264-21-726485-26",
+          "status": "Действует",
+          "issueDate": "2026-08-29",
+          "startDate": "2026-08-29",
+          "endDate": "2027-08-29",
+          "premium": {
+            "amount": 37262.19,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Валерий Виленович Хохлов",
+          "birthDate": "1957-09-28"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Розничные посредники",
+          "manager": "Спиридон Изотович Ширяев"
+        }
+      },
+      {
+        "type": "INSURED_PERSON",
+        "value": {
+          "fullName": "Тимофей Валерианович Яковлев",
+          "birthDate": "1994-11-29"
+        }
+      },
+      {
+        "type": "COVERAGE",
+        "value": {
+          "name": "Только работа",
+          "sport": "Футбол"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Смерть НС",
+          "sum": 4260384.2,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Инвалидность НС",
+          "sum": 752405.53,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Временная нетрудоспособность НС",
+          "sum": 3386408.21,
+          "currency": "RUB"
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "NS",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "NS",
+          "number": "359-64-102688-26",
+          "status": "Действует",
+          "issueDate": "2026-10-22",
+          "startDate": "2026-10-22",
+          "endDate": "2027-10-22",
+          "premium": {
+            "amount": 49334.24,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Архипова Пелагея Богдановна",
+          "birthDate": "1976-12-20"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Bancassurance",
+          "manager": "Русакова Лукия Мироновна"
+        }
+      },
+      {
+        "type": "INSURED_PERSON",
+        "value": {
+          "fullName": "Оксана Святославовна Зиновьева",
+          "birthDate": "1972-02-19"
+        }
+      },
+      {
+        "type": "COVERAGE",
+        "value": {
+          "name": "24 часа",
+          "sport": null
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Смерть НС",
+          "sum": 4408959.05,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Инвалидность НС",
+          "sum": 3804194.86,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Временная нетрудоспособность НС",
+          "sum": 4633195.34,
+          "currency": "RUB"
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "NS",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "NS",
+          "number": "948-12-811097-26",
+          "status": "Действует",
+          "issueDate": "2026-09-22",
+          "startDate": "2026-09-22",
+          "endDate": "2027-09-22",
+          "premium": {
+            "amount": 41875.75,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Беспалов Марк Артурович",
+          "birthDate": "1960-09-07"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Авдеева Ия Аскольдовна"
+        }
+      },
+      {
+        "type": "INSURED_PERSON",
+        "value": {
+          "fullName": "Оксана Борисовна Макарова",
+          "birthDate": "1997-04-16"
+        }
+      },
+      {
+        "type": "COVERAGE",
+        "value": {
+          "name": "24 часа",
+          "sport": "Плавание"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Смерть НС",
+          "sum": 4807853.11,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Инвалидность НС",
+          "sum": 1560517.79,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Временная нетрудоспособность НС",
+          "sum": 2270695.1,
+          "currency": "RUB"
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "KNS",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "KNS",
+          "number": "553-88-290062-26",
+          "status": "Действует",
+          "issueDate": "2026-08-03",
+          "startDate": "2026-08-03",
+          "endDate": "2027-08-03",
+          "premium": {
+            "amount": 5720.98,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Николаева Дарья Николаевна",
+          "birthDate": "1984-09-20"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Мухина Тамара Леоновна"
+        }
+      },
+      {
+        "type": "INSURED_PERSON",
+        "value": {
+          "fullName": "Куприян Игнатьевич Корнилов",
+          "birthDate": "1982-10-04"
+        }
+      },
+      {
+        "type": "COVERAGE",
+        "value": {
+          "name": "24 часа",
+          "sport": null
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Смерть НС",
+          "sum": 192290.09,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Инвалидность НС",
+          "sum": 367879.8,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Временная нетрудоспособность НС",
+          "sum": 2094220.02,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "PROGRAM",
+        "value": {
+          "name": "НС Интернет",
+          "agreementId": 755
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "KNS",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "KNS",
+          "number": "354-90-715424-26",
+          "status": "Действует",
+          "issueDate": "2026-10-22",
+          "startDate": "2026-10-22",
+          "endDate": "2027-10-22",
+          "premium": {
+            "amount": 16409.82,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Викентий Ефстафьевич Фомичев",
+          "birthDate": "1980-09-25"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Нина Феликсовна Орехова"
+        }
+      },
+      {
+        "type": "INSURED_PERSON",
+        "value": {
+          "fullName": "Абрамов Давыд Ааронович",
+          "birthDate": "1969-07-26"
+        }
+      },
+      {
+        "type": "COVERAGE",
+        "value": {
+          "name": "24 часа",
+          "sport": "Футбол"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Смерть НС",
+          "sum": 3540469.35,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Инвалидность НС",
+          "sum": 3467098.72,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Временная нетрудоспособность НС",
+          "sum": 2533865.61,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "PROGRAM",
+        "value": {
+          "name": "НС Интернет",
+          "agreementId": 150
+        }
+      }
+    ]
+  },
+  {
+    "source": "faker",
+    "insuranceType": "KNS",
+    "__relations": [
+      {
+        "type": "POLICY_HEADER",
+        "value": {
+          "line": "KNS",
+          "number": "654-13-860279-26",
+          "status": "Действует",
+          "issueDate": "2026-08-20",
+          "startDate": "2026-08-20",
+          "endDate": "2027-08-20",
+          "premium": {
+            "amount": 34944.71,
+            "currency": "RUB"
+          }
+        }
+      },
+      {
+        "type": "POLICY_HOLDER",
+        "value": {
+          "fullName": "Елисей Ерофеевич Андреев",
+          "birthDate": "1991-03-27"
+        }
+      },
+      {
+        "type": "SALES_CONTEXT",
+        "value": {
+          "channel": "Брокеры",
+          "manager": "Полина Геннадиевна Мельникова"
+        }
+      },
+      {
+        "type": "INSURED_PERSON",
+        "value": {
+          "fullName": "Татьяна Алексеевна Гордеева",
+          "birthDate": "1960-02-16"
+        }
+      },
+      {
+        "type": "COVERAGE",
+        "value": {
+          "name": "Только работа",
+          "sport": "Плавание"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Смерть НС",
+          "sum": 2286972.27,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Инвалидность НС",
+          "sum": 3281653.9,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "RISK",
+        "value": {
+          "name": "Временная нетрудоспособность НС",
+          "sum": 1117830.02,
+          "currency": "RUB"
+        }
+      },
+      {
+        "type": "PROGRAM",
+        "value": {
+          "name": "НС Интернет",
+          "agreementId": 409
+        }
+      }
+    ]
+  }
+]
